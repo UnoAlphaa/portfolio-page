@@ -1,8 +1,32 @@
-# React + Vite
+# Unoamaka Charles Asielue — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio of **Unoamaka Charles Asielue**, Frontend Engineer & LLM Code Evaluator based in Abuja, Nigeria.
 
-Currently, two official plugins are available:
+I evaluate frontier LLM outputs (Handshake AI, Outlier — 2026), build React/TypeScript interfaces, and write developer documentation for AI agent frameworks (Mastra, TanStack Start).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Stack
+
+- **Next.js 15.5.31** (App Router, patched security release)
+- **React 19** + **TypeScript**
+- **Tailwind CSS** with a custom dark design system
+- Accessible by default: semantic HTML, focus states, `prefers-reduced-motion` support, SEO + Open Graph metadata
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+## Production build
+
+```bash
+npm run build
+npm start
+```
+
+## Links
+
+- GitHub: https://github.com/UnoAlphaa
+- LinkedIn: https://www.linkedin.com/in/unoamaka-charles-dev
+- Email: asieluecharlie@gmail.com

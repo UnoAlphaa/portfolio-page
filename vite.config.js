@@ -1,7 +1,3 @@
-import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react'
-
-// https://vite.dev/config/
-export default defineConfig({
-  plugins: [react()],
-})
+// This site was rebuilt with Next.js; Vite is no longer used.
+// This stub replaces the old Vite config so nothing references it.
+export default {};
