@@ -20,7 +20,7 @@ const projects = [
     title: "Dentist App",
     body: "A modern web application for a dental practice, built with a reusable component system and strict code-quality tooling (Biome). My most recent shipped interface work.",
     stack: ["TypeScript", "React", "Next.js", "Biome"],
-    href: "https://github.com/UnoAlphaa/dentistapp", live: false,
+    href: "https://dentistapp-roan.vercel.app", live: true,
   },
   {
     tag: "Full-Stack · CRUD",
