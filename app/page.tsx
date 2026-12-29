@@ -27,7 +27,7 @@ const projects = [
     title: "Productiviti",
     body: "A full-stack product-sharing platform with complete CRUD functionality across a separate frontend and backend, wired together through a REST API.",
     stack: ["JavaScript", "React", "Node.js", "REST APIs"],
-    href: "https://github.com/UnoAlphaa/productiviti", live: false,
+    href: "https://productiviti-nine.vercel.app", live: true,
   },
   {
     tag: "Next.js · Auth",
