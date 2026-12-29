@@ -6,35 +6,35 @@ const projects = [
     title: "Mastra App",
     body: "A reference implementation of an AI agent built with the Mastra framework — agent setup, state tracking, and a GitHub-analysis tool — created to anchor my technical writing on agent architecture. Containerised with Docker and configured through environment variables.",
     stack: ["TypeScript", "Mastra", "Docker", "REST APIs"],
-    href: "https://github.com/UnoAlphaa/mastra-app",
+    href: "https://github.com/UnoAlphaa/mastra-app", live: false,
   },
   {
     tag: "AI Product · TypeScript",
     title: "Study Buddy",
     body: "An AI-powered learning companion that helps users study smarter: personalised quizzes, topic explanations, flashcards, and progress tracking in a component-driven React interface.",
     stack: ["TypeScript", "React", "Next.js", "Tailwind CSS"],
-    href: "https://github.com/UnoAlphaa/study_buddy",
+    href: "https://study-buddy-tan-delta.vercel.app", live: true,
   },
   {
     tag: "Web App · TypeScript",
     title: "Dentist App",
     body: "A modern web application for a dental practice, built with a reusable component system and strict code-quality tooling (Biome). My most recent shipped interface work.",
     stack: ["TypeScript", "React", "Next.js", "Biome"],
-    href: "https://github.com/UnoAlphaa/dentistapp",
+    href: "https://github.com/UnoAlphaa/dentistapp", live: false,
   },
   {
     tag: "Full-Stack · CRUD",
     title: "Productiviti",
     body: "A full-stack product-sharing platform with complete CRUD functionality across a separate frontend and backend, wired together through a REST API.",
     stack: ["JavaScript", "React", "Node.js", "REST APIs"],
-    href: "https://github.com/UnoAlphaa/productiviti",
+    href: "https://github.com/UnoAlphaa/productiviti", live: false,
   },
   {
     tag: "Next.js · Auth",
     title: "UC Pitchify",
     body: "A pitch-creation and sharing app built on the Next.js App Router with authentication and a reusable component UI.",
     stack: ["TypeScript", "Next.js", "Auth", "Tailwind CSS"],
-    href: "https://github.com/UnoAlphaa/uc_pitchify",
+    href: "https://uc-pitchify.vercel.app", live: true,
   },
 ];
 
@@ -211,7 +211,7 @@ export default function Home() {
                   ))}
                 </div>
                 <a className="more" href={p.href}>
-                  View on GitHub →
+                  {p.live ? "View live site →" : "View on GitHub →"}
                 </a>
               </article>
             ))}
