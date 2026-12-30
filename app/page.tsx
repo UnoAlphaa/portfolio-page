@@ -6,7 +6,7 @@ const projects = [
     title: "Mastra App",
     body: "A reference implementation of an AI agent built with the Mastra framework — agent setup, state tracking, and a GitHub-analysis tool — created to anchor my technical writing on agent architecture. Containerised with Docker and configured through environment variables.",
     stack: ["TypeScript", "Mastra", "Docker", "REST APIs"],
-    href: "https://github.com/UnoAlphaa/mastra-app", live: false,
+    href: "https://mastra-app-sigma.vercel.app", live: true,
   },
   {
     tag: "AI Product · TypeScript",
