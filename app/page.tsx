@@ -1,4 +1,5 @@
 import Animations from "./animations";
+import WalkingAvatar from "./walking-avatar";
 
 const projects = [
   {
@@ -136,6 +137,8 @@ export default function Home() {
           <div className="orb orb-a" aria-hidden="true" />
           <div className="orb orb-b" aria-hidden="true" />
           <div className="hero-inner">
+          <div className="hero-grid">
+          <div className="hero-copy">
           <p className="badge">
             <span className="dot" aria-hidden="true" />
             Available for remote expert work · Abuja, Nigeria (WAT)
@@ -165,6 +168,9 @@ export default function Home() {
             <a className="btn btn-ghost" href="https://www.linkedin.com/in/unoamaka-charles-dev">
               LinkedIn ↗
             </a>
+          </div>
+          </div>
+          <WalkingAvatar />
           </div>
 
           <div className="proof-strip" aria-label="Highlights">
